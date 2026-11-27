@@ -1,6 +1,6 @@
 # Hallo, ich bin Walter Edgard Correa Román
 
-Ich verbinde fast **35 Jahre technische Berufserfahrung** in Elektronik, Messtechnik und Qualitätssicherung mit meiner aktuellen Weiterbildung zum **IT-Fachkraft für Data Science & AI** an der **WBS CODING SCHOOL** (09/2026 – 09/2027).
+Ich verbinde fast **35 Jahre technische Berufserfahrung** in Elektronik, Messtechnik und Qualitätssicherung mit meiner aktuellen Weiterbildung zur **IT-Fachkraft für Data Science & AI** an der **WBS CODING SCHOOL** (09/2026 – 09/2027).
 
 Als **Staatlich geprüfter Elektrotechniker (Automation & IT)** arbeite ich analytisch, strukturiert und lösungsorientiert – von der Arbeit mit Messdaten und Systemen bis hin zu Datenanalyse, *Machine Learning* und *KI-Anwendungen*.
 
